@@ -46,7 +46,7 @@
 
 <div align="center">
 
-![Building](https://img.shields.io/badge/BUILDING-AI%powered%20web%20apps-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
+![Building](https://img.shields.io/badge/BUILDING-AI%20powered%20web%20apps-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
 ![Learning](https://img.shields.io/badge/LEARNING-system%20design-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
 ![Ask](https://img.shields.io/badge/ASK%20ME-react%20%7C%20node%20%7C%20python-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
 
