@@ -6,11 +6,11 @@
 
 <img src="./assets/yuvaraj_name_grid.svg" alt="Yuvaraj"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=6EE7B7&background=00000000&center=true&vCenter=true&width=550&lines=root%40yuvaraj%3A~%24+whoami;software_engineering_student;root%40yuvaraj%3A~%24+status;compiling+ideas+into+production+code;root%40yuvaraj%3A~%24+uptime;always+learning%2C+always+shipping" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=6EE7B7&background=00000000&center=true&vCenter=true&width=550&lines=root%40yuvaraj%3A~%24+whoami;web_developer;root%40yuvaraj%3A~%24+status;compiling+ideas+into+production+code;root%40yuvaraj%3A~%24+uptime;always+learning%2C+always+shipping" />
 
 <br><br>
 
-<a href="#"><img src="https://img.shields.io/badge/-PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=6EE7B7" /></a> <a href="https://linkedin.com/in/yuva-raj-v-a"><img src="https://img.shields.io/badge/-LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=6EE7B7" /></a> <a href="mailto:yuvarajvj18@gmail.com"><img src="https://img.shields.io/badge/-MAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=6EE7B7" /></a> <a href="./Resume.pdf"><img src="https://img.shields.io/badge/-RESUME-0d1117?style=for-the-badge&logo=readdotcv&logoColor=6EE7B7" /></a>
+<a href="https://yuva-raj.vercel.app/"><img src="https://img.shields.io/badge/-PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=6EE7B7" /></a> <a href="https://linkedin.com/in/yuva-raj-v/"><img src="https://img.shields.io/badge/-LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=6EE7B7" /></a> <a href="mailto:yuvarajvj18@gmail.com"><img src="https://img.shields.io/badge/-MAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=6EE7B7" /></a> <a href="./Resume.pdf"><img src="https://img.shields.io/badge/-RESUME-0d1117?style=for-the-badge&logo=readdotcv&logoColor=6EE7B7" /></a>
 
 <br><br>
 
@@ -25,10 +25,10 @@
 [ 01 ]  about
 
 <table>
-<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td width="110"><code>education</code></td><td>B.Tech Computer Science & Business Systems · Rajalakshmi Engineering College</td></tr>
+<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td width="110"><code>education</code></td><td>B.E. Computer Science & Business Systems · Rajalakshmi Engineering College · 2023–2027</td></tr>
 <tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlemaps&logoColor=6EE7B7" width="30"/></td><td><code>location</code></td><td>chennai, india</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=react&logoColor=6EE7B7" width="30"/></td><td><code>focus</code></td><td>react · node · java · ai-integrated web apps</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=gnubash&logoColor=6EE7B7" width="30"/></td><td><code>role</code></td><td>engineering student · aspiring software developer</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=react&logoColor=6EE7B7" width="30"/></td><td><code>focus</code></td><td>react · next.js · node.js · python · ai-integrated web apps</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=gnubash&logoColor=6EE7B7" width="30"/></td><td><code>role</code></td><td>final-year student · web developer</td></tr>
 </table>
 
 "first, solve the problem. then, write the code."
@@ -50,7 +50,7 @@
 [ 03 ]  stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,html,css,nodejs,express,postgres,mongodb,mysql,git,github,figma&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,django,fastapi,mongodb,mysql,git,github,vscode,figma&theme=dark&perline=8" />
 </div>
 
 <br>
@@ -78,13 +78,13 @@
 <tr>
 <td width="33%" valign="top">
 
-<img src="https://img.shields.io/badge/-000?style=flat-square&logo=letsencrypt&logoColor=6EE7B7" width="30"/> civicpulse
+<img src="https://img.shields.io/badge/-000?style=flat-square&logo=letsencrypt&logoColor=6EE7B7" width="30"/> focusflow
 
-municipal grievance redressal platform
+privacy-first productivity and focus tracking app
 
-<img src="https://skillicons.dev/icons?i=react" height="26"/> <img src="https://skillicons.dev/icons?i=nodejs" height="26"/>
+<img src="https://skillicons.dev/icons?i=nextjs" height="26"/> <img src="https://skillicons.dev/icons?i=js" height="26"/>
 
-react · node.js · prisma · postgresql · supabase
+next.js · convex · gemini api · web crypto api
 
 </td>
 <td width="33%" valign="top">
@@ -95,18 +95,18 @@ public transport delay tracking application
 
 <img src="https://skillicons.dev/icons?i=python" height="26"/> <img src="https://skillicons.dev/icons?i=react" height="26"/>
 
-python · supabase · leaflet.js · gemini ai
+react · typescript · flask · mysql · leaflet.js · gemini api
 
 </td>
 <td width="33%" valign="top">
 
-<img src="https://img.shields.io/badge/-000?style=flat-square&logo=googleclassroom&logoColor=6EE7B7" width="30"/> internship-recommendation
+<img src="https://img.shields.io/badge/-000?style=flat-square&logo=googleclassroom&logoColor=6EE7B7" width="30"/> weather-application
 
-ai-powered internship recommendation engine
+real-time weather single-page application
 
-<img src="https://skillicons.dev/icons?i=react" height="26"/> <img src="https://skillicons.dev/icons?i=nodejs" height="26"/>
+<img src="https://skillicons.dev/icons?i=react" height="26"/> <img src="https://skillicons.dev/icons?i=ts" height="26"/>
 
-react · node.js · express · postgresql · pwa
+react · typescript · html · css
 
 </td>
 </tr>
@@ -118,7 +118,7 @@ react · node.js · express · postgresql · pwa
 
 <table>
 <!-- <tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=workplace&logoColor=6EE7B7" width="30"/></td><td width="100"><code>2025</code></td><td><b>full stack development intern</b> · internship experience<br/><sub>built and debugged frontend and backend modules in a production workflow</sub></td></tr> -->
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=workplace&logoColor=6EE7B7" width="30"/></td><td><code>2024</code></td><td><b>web development intern</b> · internship experience<br/><sub>designed responsive pages and refined ui components across devices</sub></td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=workplace&logoColor=6EE7B7" width="30"/></td><td><code>2025</code></td><td><b>web developer intern</b> · taras solutions, chennai<br/><sub>designed responsive pages and enhanced ui components across devices</sub></td></tr>
 </table>
 
 <br>
@@ -134,10 +134,10 @@ react · node.js · express · postgresql · pwa
 </div>
 
 <table>
-<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=ieee&logoColor=6EE7B7" width="30"/></td><td>hackwithinfy 2026 — round 1 qualifier</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td>b.tech computer science & business systems — rajalakshmi engineering college</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=github&logoColor=6EE7B7" width="30"/></td><td>building ai-integrated full-stack applications</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=leetcode&logoColor=6EE7B7" width="30"/></td><td>focused on data structures, algorithms & software engineering</td></tr>
+<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=ieee&logoColor=6EE7B7" width="30"/></td><td>top 10 among 115 teams — workato ai hackathon</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td>b.e. computer science & business systems — rajalakshmi engineering college</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=github&logoColor=6EE7B7" width="30"/></td><td>winner — envision hackathon & invente technical events, ssn college of engineering</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=leetcode&logoColor=6EE7B7" width="30"/></td><td>participant — 24-hour hackathon, sri venkateswara college of engineering (svce)</td></tr>
 </table>
 
 <br>
@@ -157,4 +157,3 @@ react · node.js · express · postgresql · pwa
 <div align="center">
 <sub>exit code 0 · thanks for stopping by</sub>
 </div>
-
