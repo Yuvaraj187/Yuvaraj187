@@ -30,10 +30,10 @@
 ```
 
 <table>
-<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td width="110"><code>education</code></td><td>b.e. computer science & business systems · rajalakshmi engineering college · cgpa 7.44</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlemaps&logoColor=6EE7B7" width="30"/></td><td><code>location</code></td><td>chennai, india</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=react&logoColor=6EE7B7" width="30"/></td><td><code>focus</code></td><td>react · next.js · node.js · python · ai-integrated web apps</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=gnubash&logoColor=6EE7B7" width="30"/></td><td><code>role</code></td><td>final-year student · web developer</td></tr>
+<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td width="110"><code>Education</code></td><td>B.Tech Computer Science & Business Systems · Rajalakshmi Engineering College · Cgpa 7.44</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlemaps&logoColor=6EE7B7" width="30"/></td><td><code>Location</code></td><td>Chennai, India</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=react&logoColor=6EE7B7" width="30"/></td><td><code>Focus</code></td><td>react · node.js · python · ai-integrated web apps</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=gnubash&logoColor=6EE7B7" width="30"/></td><td><code>Role</code></td><td>Full Stack Developer, fresher</td></tr>
 </table>
 
 > *"first, solve the problem. then, write the code."*
@@ -46,9 +46,9 @@
 
 <div align="center">
 
-![Building](https://img.shields.io/badge/BUILDING-AI%20integrated%20web%20apps-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
-![Learning](https://img.shields.io/badge/LEARNING-DSA%20%26%20problem%20solving-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
-![Ask](https://img.shields.io/badge/ASK%20ME-react%20%7C%20next.js%20%7C%20python-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
+![Building](https://img.shields.io/badge/BUILDING-AI%powered%20web%20apps-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
+![Learning](https://img.shields.io/badge/LEARNING-system%20design-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
+![Ask](https://img.shields.io/badge/ASK%20ME-react%20%7C%20node%20%7C%20python-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
 
 </div>
 
@@ -57,9 +57,8 @@
 ```
 [ 03 ]  stack
 ```
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,django,fastapi,mongodb,mysql,git,github,vscode,figma&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,django,mongodb,mysql,git,github,figma&theme=dark&perline=8" />
 </div>
 
 <br>
@@ -100,17 +99,7 @@ privacy-first, end-to-end encrypted productivity app
 `next.js` `convex` `gemini api` `web crypto api`
 
 </td>
-<td width="33%" valign="top">
 
-<img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlemaps&logoColor=6EE7B7" width="30"/> **cityconnect**
-
-offline-first public transport delay tracker with qr tickets
-
-<img src="https://skillicons.dev/icons?i=react" height="26"/>&nbsp;<img src="https://skillicons.dev/icons?i=flask" height="26"/>
-
-`react` `typescript` `flask` `mysql` `gemini api`
-
-</td>
 <td width="33%" valign="top">
 
 <img src="https://img.shields.io/badge/-000?style=flat-square&logo=googleclassroom&logoColor=6EE7B7" width="30"/> **weather-app**
@@ -120,6 +109,18 @@ real-time spa with geocoded location lookup
 <img src="https://skillicons.dev/icons?i=react" height="26"/>&nbsp;<img src="https://skillicons.dev/icons?i=ts" height="26"/>
 
 `react` `typescript` `html` `css`
+
+</td>
+
+<td width="33%" valign="top">
+
+<img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlemaps&logoColor=6EE7B7" width="30"/> **cityconnect**
+
+offline-first public transport delay tracker with qr tickets
+
+<img src="https://skillicons.dev/icons?i=react" height="26"/>&nbsp;<img src="https://skillicons.dev/icons?i=flask" height="26"/>
+
+`react` `typescript` `flask` `mysql` `gemini api`
 
 </td>
 </tr>
@@ -143,18 +144,17 @@ real-time spa with geocoded location lookup
 
 <div align="center">
 
-![Workato](https://img.shields.io/badge/WORKATO%20AI%20HACKATHON-Top%2010%20of%20115-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
-![Envision](https://img.shields.io/badge/ENVISION%20HACKATHON-Winner-1a1a1a?style=for-the-badge&labelColor=0d1117&color=FFD60A)
-![Invente](https://img.shields.io/badge/INVENTE%20SSN-Technical%20Events%20Winner-1a1a1a?style=for-the-badge&labelColor=0d1117&color=FFD60A)
+![Oracle](https://img.shields.io/badge/ORACLE-AI%20Vector%20Search-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![NPTEL](https://img.shields.io/badge/NPTEL-IoT%20Elite+Silver-1a1a1a?style=for-the-badge&labelColor=0d1117&color=6EE7B7)
+![Winner](https://img.shields.io/badge/ENVISION%20HACKATHON-Winner-1a1a1a?style=for-the-badge&labelColor=0d1117&color=FFD60A)
 
 </div>
 
 <table>
-<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=ieee&logoColor=6EE7B7" width="30"/></td><td>videography team lead — department technical club, rajalakshmi engineering college</td></tr>
-<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td>participant — 24-hour hackathon, sri venkateswara college of engineering (svce)</td></tr>
+<tr><td width="42"><img src="https://img.shields.io/badge/-000?style=flat-square&logo=ieee&logoColor=6EE7B7" width="30"/></td><td>videography team lead - department technical club</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=googlescholar&logoColor=6EE7B7" width="30"/></td><td>committee member — CSBS department class committee</td></tr>
+<tr><td><img src="https://img.shields.io/badge/-000?style=flat-square&logo=readdotcv&logoColor=6EE7B7" width="30"/></td><td>participant — 24-hour hackathon, sri venkateswara college of engineering (svce)</td></tr>
 </table>
-
-<br>
 
 ```
 [ 08 ]  contributions
