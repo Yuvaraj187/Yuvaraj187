@@ -58,7 +58,7 @@
 [ 03 ]  stack
 ```
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,django,mongodb,mysql,git,github,figma&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,django,mongodb,mysql,git,github,figma&theme=dark&perline=7" />
 </div>
 
 <br>
